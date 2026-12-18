@@ -4,7 +4,6 @@
 
 **Backend & AI Systems**
 
-
 [LinkedIn](https://www.linkedin.com/in/aadislnk/) &nbsp;·&nbsp; [Email](mailto:adityasohanslnk@gmail.com) &nbsp;·&nbsp; [LeetCode](LEETCODE_PROFILE_URL)
 
 </div>
@@ -15,6 +14,19 @@
 
 I’m interested in building software that solves practical problems, with a particular focus on backend engineering and AI-powered applications.
 
+### Technical Skills
+
+| Category | Technologies |
+|---|---|
+| **Languages** | Java, Python, JavaScript, SQL |
+| **Backend Development** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, JDBC, REST APIs |
+| **Databases & Storage** | PostgreSQL, Redis, pgvector |
+| **Messaging & Communication** | WebSocket, STOMP, Redis Streams, Redis Pub/Sub |
+| **AI & Search** | RAG, Semantic Search, Vector Embeddings |
+| **Frontend** | React.js, React Hooks, React Router |
+| **Developer Tools** | Git, GitHub, Maven, Docker, Docker Compose, Flyway, Tree-sitter |
+
+---
 
 ### Projects
 
@@ -53,16 +65,5 @@ A messaging application with one-to-one and group conversations.
 </tr>
 </table>
 
-### Technical Skills
-
-| Category | Technologies |
-|---|---|
-| **Languages** | Java, Python, JavaScript, SQL |
-| **Backend Development** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, JDBC, REST APIs |
-| **Databases & Storage** | PostgreSQL, Redis, pgvector |
-| **Messaging & Communication** | WebSocket, STOMP, Redis Streams, Redis Pub/Sub |
-| **AI & Search** | RAG, Semantic Search, Vector Embeddings |
-| **Frontend** | React.js, React Hooks, React Router |
-| **Developer Tools** | Git, GitHub, Maven, Docker, Docker Compose, Flyway, Tree-sitter |
-
 ---
+
