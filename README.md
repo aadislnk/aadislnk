@@ -1,16 +1,68 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**aadislnk/aadislnk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Adityaraj Solanki
 
-Here are some ideas to get you started:
+**Backend & AI Systems**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+[LinkedIn](https://www.linkedin.com/in/aadislnk/) &nbsp;·&nbsp; [Email](mailto:adityasohanslnk@gmail.com) &nbsp;·&nbsp; [LeetCode](LEETCODE_PROFILE_URL)
+
+</div>
+
+---
+
+### Introduction
+
+I’m interested in building software that solves practical problems, with a particular focus on backend engineering and AI-powered applications.
+
+
+### Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 · CodeDecode**
+
+*Java Codebase Explorer and Dependency Graph*
+
+A tool for exploring unfamiliar Java repositories without manually tracing the entire codebase.
+
+- Tree-sitter-based source parsing and class dependency graphs.
+- Semantic code search with pgvector.
+- RAG-based Q&A with file and line citations.
+
+**[View Repository →](REPO_URL_CODEDECODE)**
+
+</td>
+<td width="50%" valign="top">
+
+**02 · Sandesh**
+
+*Real-Time Messaging Application*
+
+A messaging application with one-to-one and group conversations.
+
+- WebSocket/STOMP messaging with typing indicators and read receipts.
+- Redis Streams and Pub/Sub for message processing.
+- Transactional Outbox Pattern for reliable event delivery.
+
+**[View Repository →](REPO_URL_SANDESH)**
+
+</td>
+</tr>
+</table>
+
+### Technical Skills
+
+| Category | Technologies |
+|---|---|
+| **Languages** | Java, Python, JavaScript, SQL |
+| **Backend Development** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, JDBC, REST APIs |
+| **Databases & Storage** | PostgreSQL, Redis, pgvector |
+| **Messaging & Communication** | WebSocket, STOMP, Redis Streams, Redis Pub/Sub |
+| **AI & Search** | RAG, Semantic Search, Vector Embeddings |
+| **Frontend** | React.js, React Hooks, React Router |
+| **Developer Tools** | Git, GitHub, Maven, Docker, Docker Compose, Flyway, Tree-sitter |
+
+---
