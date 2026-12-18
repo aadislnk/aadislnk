@@ -32,7 +32,7 @@ A tool for exploring unfamiliar Java repositories without manually tracing the e
 - Semantic code search with pgvector.
 - RAG-based Q&A with file and line citations.
 
-**[View Repository →](REPO_URL_CODEDECODE)**
+**[View Repository →](https://github.com/aadislnk/CodeDecode-Java-Codebase-Explorer-and-Dependency-Graph.git)**
 
 </td>
 <td width="50%" valign="top">
@@ -47,7 +47,7 @@ A messaging application with one-to-one and group conversations.
 - Redis Streams and Pub/Sub for message processing.
 - Transactional Outbox Pattern for reliable event delivery.
 
-**[View Repository →](REPO_URL_SANDESH)**
+**[View Repository →](https://github.com/aadislnk/Sandesh-Real-Time-Messaging-Application.git)**
 
 </td>
 </tr>
